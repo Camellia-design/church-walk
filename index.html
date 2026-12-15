@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>哥特教堂 · 第一人称行走 Demo 下载</title>
-  <meta name="description" content="哥特教堂第一人称行走 Demo 的 Windows 最新版下载页。固定链接始终指向最新版。">
+  <meta name="description" content="哥特教堂第一人称行走 Demo 的 Windows 最新版下载页。支持 F5 切换第三人称查看角色和跑步动画。固定链接始终指向最新版。">
   <link rel="icon" type="image/jpeg" href="assets/hero.jpg">
   <style>
     :root {
@@ -75,7 +75,7 @@
     figure { margin: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--panel-2); }
     figure img { display: block; width: 100%; height: auto; }
     figcaption { padding: 10px 13px; color: var(--muted); font-size: 13px; }
-    .controls-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .controls-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
     .key { border: 1px solid var(--line); background: var(--panel-2); border-radius: 12px; padding: 13px 14px; font-size: 14px; }
     .key b { display: block; color: var(--gold-2); margin-bottom: 3px; }
     .key span { color: var(--muted); font-size: 13px; }
@@ -94,12 +94,12 @@
     <div class="wrap">
       <div class="topline">
         <div class="brand"><span class="brand-dot"></span>Gothic Church Walk · Windows Demo</div>
-        <span class="version-chip">最新版 <span id="version-chip">v0.1.0</span></span>
+        <span class="version-chip">最新版 <span id="version-chip">v0.2.0</span></span>
       </div>
       <div class="hero-grid">
         <div>
           <h1>下载<span>哥特教堂</span>行走 Demo</h1>
-          <p class="lead">由 Blender 教堂场景转换而来的 Godot 4.8 第一人称 Demo。WASD 行走、鼠标视角，可以从西侧步道走上台阶，穿过敞开的木门，一直走到圣坛。</p>
+          <p class="lead">由 Blender 教堂场景转换而来的 Godot 4.8 第一人称 Demo。WASD 行走、鼠标视角，按 <b>F5</b> 切换第三人称查看角色；可以从西侧步道走上台阶，穿过敞开的木门，一直走到圣坛。</p>
           <div class="cta-row">
             <a class="btn btn-primary" id="download-btn" href="downloads/church-walk-windows-latest.zip" download>⬇ 下载 Windows 最新版</a>
             <a class="btn btn-ghost" href="#controls">操作说明</a>
@@ -107,7 +107,7 @@
         </div>
         <aside class="info-card">
           <h2>当前最新版</h2>
-          <div class="info-row"><span>版本</span><b id="version-text">v0.1.0</b></div>
+          <div class="info-row"><span>版本</span><b id="version-text">v0.2.0</b></div>
           <div class="info-row"><span>构建时间</span><b id="updated-text">—</b></div>
           <div class="info-row"><span>Windows 包大小</span><b id="size-text">—</b></div>
           <div class="info-row"><span>格式</span><b>zip · 单文件 exe</b></div>
@@ -122,12 +122,12 @@
       <div class="download-box">
         <div>
           <h2>下载 Windows 最新版</h2>
-          <p>解压后双击 <code>ChurchWalk.exe</code>。固定链接永远指向最新版；当前版本 <b id="version-inline">v0.1.0</b>。</p>
+          <p>解压后双击 <code>ChurchWalk.exe</code>。固定链接永远指向最新版；当前版本 <b id="version-inline">v0.2.0</b>。</p>
           <div class="hash" id="hash-text">SHA-256：加载中…</div>
         </div>
         <div class="download-actions">
           <a class="btn btn-primary" id="download-btn-2" href="downloads/church-walk-windows-latest.zip" download>下载最新版</a>
-          <a class="btn btn-ghost" id="version-zip-link" href="downloads/church-walk-windows-v0.1.0.zip" download>本版本存档</a>
+          <a class="btn btn-ghost" id="version-zip-link" href="downloads/church-walk-windows-v0.2.0.zip" download>本版本存档</a>
         </div>
       </div>
       <p class="note">未签名的开发版：如果 Windows 提示“未知发布者”，选择“更多信息 → 仍要运行”。macOS / Linux 版暂未打包。</p>
@@ -139,7 +139,8 @@
           <h2>这个版本里有什么</h2>
           <p>场景来自之前用 Blender 建模的完整教堂：双塔西立面、玫瑰窗、中殿、侧廊、横厅、圣坛、唱诗班席、祭坛金屏、管风琴和庭院墓地。Godot 版重新做了碰撞、材质贴图和室内灯光。</p>
           <ul class="feature-list">
-            <li>第一人称控制：WASD/方向键行走、鼠标视角、Shift 冲刺、Space 跳跃</li>
+            <li>第一人称控制：WASD/方向键行走、鼠标视角、Shift 冲刺、Space 跳跃；按 F5 切换第三人称</li>
+            <li>角色模型：Meshy AI 的 Midnight Elegance，52 根骨骼的 SmartRigArmature + Running 跑步循环；行走/冲刺时按速度播放跑步动画，静止时停在当前跑姿</li>
             <li>真实尺度碰撞：墙、柱子、长椅、祭坛、唱诗班席、庭院围墙、墓碑和树干；楼梯用隐藏坡道，可直接走上去</li>
             <li>程序化贴图重建：石材、木纹、地面、屋顶、草地和 19 张彩色玻璃贴图</li>
             <li>固定下载链接：<a href="downloads/church-walk-windows-latest.zip">downloads/church-walk-windows-latest.zip</a> 永远指向最新版</li>
@@ -151,8 +152,8 @@
             <figcaption>外观 · 教堂与庭院</figcaption>
           </figure>
           <figure>
-            <img src="assets/hud_entry.jpg" alt="游戏内入口画面" loading="lazy">
-            <figcaption>游戏内 · 入口视角</figcaption>
+            <img src="assets/thirdperson.jpg" alt="第三人称角色画面" loading="lazy">
+            <figcaption>第三人称 · F5 查看角色和跑步动画</figcaption>
           </figure>
         </div>
       </div>
@@ -170,6 +171,7 @@
             <div class="key"><b>鼠标</b><span>转动视角</span></div>
             <div class="key"><b>Shift</b><span>冲刺</span></div>
             <div class="key"><b>Space</b><span>跳跃</span></div>
+            <div class="key"><b>F5</b><span>切换第一 / 第三人称</span></div>
           </div>
           <p class="note">按 <b>Esc</b> 释放鼠标；鼠标释放后在游戏画面内点击左键可重新捕获。出生点在教堂西侧步道，面向西大门。</p>
         </div>
