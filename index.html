@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>哥特教堂 · 第一人称行走 Demo 下载</title>
-  <meta name="description" content="哥特教堂第一人称行走 Demo 的 Windows 最新版下载页。第一人称显示分开的双臂，F5 切换第三人称，F6 打开手部调节面板。固定链接始终指向最新版。">
+  <meta name="description" content="哥特教堂第一人称行走 Demo 的 Windows 最新版下载页。第一人称右手握刀、左手自然放松，F5 切换第三人称，F6 打开手部和刀的调节面板。固定链接始终指向最新版。">
   <link rel="icon" type="image/jpeg" href="assets/hero.jpg">
   <style>
     :root {
@@ -94,7 +94,7 @@
     <div class="wrap">
       <div class="topline">
         <div class="brand"><span class="brand-dot"></span>Gothic Church Walk · Windows Demo</div>
-        <span class="version-chip">最新版 <span id="version-chip">v0.7.0</span></span>
+        <span class="version-chip">最新版 <span id="version-chip">v0.8.0</span></span>
       </div>
       <div class="hero-grid">
         <div>
@@ -107,7 +107,7 @@
         </div>
         <aside class="info-card">
           <h2>当前最新版</h2>
-          <div class="info-row"><span>版本</span><b id="version-text">v0.7.0</b></div>
+          <div class="info-row"><span>版本</span><b id="version-text">v0.8.0</b></div>
           <div class="info-row"><span>构建时间</span><b id="updated-text">—</b></div>
           <div class="info-row"><span>Windows 包大小</span><b id="size-text">—</b></div>
           <div class="info-row"><span>格式</span><b>zip · 单文件 exe</b></div>
@@ -122,12 +122,12 @@
       <div class="download-box">
         <div>
           <h2>下载 Windows 最新版</h2>
-          <p>解压后双击 <code>ChurchWalk.exe</code>。固定链接永远指向最新版；当前版本 <b id="version-inline">v0.7.0</b>。</p>
+          <p>解压后双击 <code>ChurchWalk.exe</code>。固定链接永远指向最新版；当前版本 <b id="version-inline">v0.8.0</b>。</p>
           <div class="hash" id="hash-text">SHA-256：加载中…</div>
         </div>
         <div class="download-actions">
           <a class="btn btn-primary" id="download-btn-2" href="downloads/church-walk-windows-latest.zip" download>下载最新版</a>
-          <a class="btn btn-ghost" id="version-zip-link" href="downloads/church-walk-windows-v0.7.0.zip" download>本版本存档</a>
+          <a class="btn btn-ghost" id="version-zip-link" href="downloads/church-walk-windows-v0.8.0.zip" download>本版本存档</a>
         </div>
       </div>
       <p class="note">未签名的开发版：如果 Windows 提示“未知发布者”，选择“更多信息 → 仍要运行”。macOS / Linux 版暂未打包。</p>
@@ -141,8 +141,8 @@
           <ul class="feature-list">
             <li>第一人称控制：WASD/方向键行走、鼠标视角、Shift 冲刺、Space 跳跃；按 F5 切换第三人称</li>
             <li>角色模型：Meshy AI 的 Midnight Elegance，52 根骨骼的 SmartRigArmature + Running 跑步循环；行走/冲刺时按速度播放跑步动画，静止时停在当前跑姿</li>
-            <li>第一人称身体：只显示相机前独立的双臂 viewmodel，双腿/躯干隐藏；双手握拳（拇指内扣）、左右分开，左手稍低右手稍高，行走/冲刺和转头时会跟着晃动；hand.R 上预留了 FirstPersonWeaponMount，以后加枪和持枪动画可单独驱动双臂骨架，不干扰跑步腿</li>
-            <li>F6 手部调节：游戏里打开面板，实时调整左右手位置、肘部方向、手腕/手掌角度、手指各节弯曲和晃动强度；调好后可保存，下次启动自动读取</li>
+            <li>第一人称身体：只显示相机前独立的双臂 viewmodel，双腿/躯干隐藏；右手握住刀柄、刀刃斜朝左上方/外，左手自然放松，行走/冲刺和转头时会跟着晃动；hand.R 上预留了 FirstPersonWeaponMount，以后加枪和持枪动画可单独驱动双臂骨架，不干扰跑步腿</li>
+            <li>F6 手部调节：游戏里打开面板，实时调整左右手位置、肘部方向、手腕/手掌角度、前臂滚转、手指各节弯曲、刀的局部位置/旋转/缩放和晃动强度；调好后可保存，下次启动自动读取</li>
             <li>真实尺度碰撞：墙、柱子、长椅、祭坛、唱诗班席、庭院围墙、墓碑和树干；楼梯用隐藏坡道，可直接走上去</li>
             <li>程序化贴图重建：石材、木纹、地面、屋顶、草地和 19 张彩色玻璃贴图</li>
             <li>固定下载链接：<a href="downloads/church-walk-windows-latest.zip">downloads/church-walk-windows-latest.zip</a> 永远指向最新版</li>
@@ -158,8 +158,8 @@
             <figcaption>第三人称 · F5 查看角色和跑步动画</figcaption>
           </figure>
           <figure>
-            <img src="assets/firstperson.jpg" alt="第一人称左右分开的双臂" loading="lazy">
-            <figcaption>第一人称 · 左右分开的双臂（双腿已隐藏）</figcaption>
+            <img src="assets/firstperson.jpg" alt="第一人称右手握刀、左手放松" loading="lazy">
+            <figcaption>第一人称 · 右手握刀，左手自然放松（双腿已隐藏）</figcaption>
           </figure>
         </div>
       </div>
