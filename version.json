@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.0",
-    "updated_utc":  "2026-12-16T00:38:10Z",
+    "version":  "0.7.0",
+    "updated_utc":  "2026-12-16T00:55:10Z",
     "windows_latest":  "downloads/church-walk-windows-latest.zip",
-    "windows_zip":  "church-walk-windows-v0.6.0.zip",
-    "size_bytes":  63613371,
-    "sha256":  "bf899ae8e0bd3c498c4714dc126df4ebd625730580013e805c22c298c036e7e3"
+    "windows_zip":  "church-walk-windows-v0.7.0.zip",
+    "size_bytes":  63613491,
+    "sha256":  "6095706aeecf3b14f35685c8985a5b66e384a29a8b901f8b2ed7f2be690b9aab"
 }
