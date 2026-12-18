@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>哥特教堂 · 第一人称行走 Demo 下载</title>
-  <meta name="description" content="哥特教堂第一人称行走 Demo 的 Windows 最新版下载页。第一人称右手握刀、左手自然放松，有血量条和左键轻刀；F5 切换第三人称，F6 打开手部和刀的调节面板，F7 用 Radmin VPN 或局域网和朋友联机。固定链接始终指向最新版。">
+  <title>哥特教堂 · 双阵营联机 Demo 下载</title>
+  <meta name="description" content="哥特教堂双阵营联机 Demo 的 Windows 最新版下载页。Godot 4.8 第三人称：1 名监管者奶娃对最多 4 名求生者，翻窗、下板、被板砸眩晕、踩碎木板、2.6 秒眩晕动画、设置与退出投票。固定链接始终指向最新版。">
   <link rel="icon" type="image/jpeg" href="assets/hero.jpg">
   <style>
     :root {
@@ -71,6 +71,7 @@
     .feature-list { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 9px; }
     .feature-list li { display: flex; gap: 10px; align-items: flex-start; color: var(--muted); font-size: 14px; }
     .feature-list li::before { content: "◆"; color: var(--gold); font-size: 10px; margin-top: 5px; }
+    .feature-list b { color: var(--text); font-weight: 600; }
     .gallery { display: grid; grid-template-columns: 1fr; gap: 16px; }
     figure { margin: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--panel-2); }
     figure img { display: block; width: 100%; height: auto; }
@@ -94,23 +95,23 @@
     <div class="wrap">
       <div class="topline">
         <div class="brand"><span class="brand-dot"></span>Gothic Church Walk · Windows Demo</div>
-        <span class="version-chip">最新版 <span id="version-chip">v0.10.0</span></span>
+        <span class="version-chip">最新版 <span id="version-chip">v0.13.0</span></span>
       </div>
       <div class="hero-grid">
         <div>
-          <h1>下载<span>哥特教堂</span>行走 Demo</h1>
-          <p class="lead">由 Blender 教堂场景转换而来的 Godot 4.8 第一人称 Demo。WASD 行走、鼠标视角，第一人称只显示相机前左右分开的双臂；按 <b>F5</b> 切换第三人称查看完整角色。</p>
+          <h1>下载<span>哥特教堂</span>双阵营联机 Demo</h1>
+          <p class="lead">Godot 4.8 第三人称联机追逐 Demo：1 名监管者「奶娃」对最多 4 名求生者。翻窗、下板、被板砸眩晕、踩碎木板、2.6 秒眩晕动画、设置与退出投票都在这一版里。</p>
           <div class="cta-row">
-            <a class="btn btn-primary" id="download-btn" href="downloads/church-walk-windows-latest.zip" download>⬇ 下载 Windows 最新版</a>
+            <a class="btn btn-primary" id="download-btn" href="https://github.com/Camellia-design/church-walk/releases/latest/download/church-walk-windows-latest.zip" download>⬇ 下载 Windows 最新版</a>
             <a class="btn btn-ghost" href="#controls">操作说明</a>
           </div>
         </div>
         <aside class="info-card">
           <h2>当前最新版</h2>
-          <div class="info-row"><span>版本</span><b id="version-text">v0.10.0</b></div>
+          <div class="info-row"><span>版本</span><b id="version-text">v0.13.0</b></div>
           <div class="info-row"><span>构建时间</span><b id="updated-text">—</b></div>
           <div class="info-row"><span>Windows 包大小</span><b id="size-text">—</b></div>
-          <div class="info-row"><span>格式</span><b>zip · 单文件 exe</b></div>
+          <div class="info-row"><span>格式</span><b>zip · 游戏 + 地图编辑器 + 教堂地图</b></div>
           <div class="info-row"><span>引擎</span><b>Godot 4.8</b></div>
         </aside>
       </div>
@@ -122,50 +123,58 @@
       <div class="download-box">
         <div>
           <h2>下载 Windows 最新版</h2>
-          <p>解压后双击 <code>ChurchWalk.exe</code>。固定链接永远指向最新版；当前版本 <b id="version-inline">v0.10.0</b>。</p>
+          <p>解压后双击 <code>ChurchWalk.exe</code>；同目录还有 <code>ChurchMapEditor.exe</code> 和 <code>maps\教堂.json</code>。固定链接永远指向最新版；当前版本 <b id="version-inline">v0.13.0</b>。</p>
           <div class="hash" id="hash-text">SHA-256：加载中…</div>
         </div>
         <div class="download-actions">
-          <a class="btn btn-primary" id="download-btn-2" href="downloads/church-walk-windows-latest.zip" download>下载最新版</a>
-          <a class="btn btn-ghost" id="version-zip-link" href="downloads/church-walk-windows-v0.10.0.zip" download>本版本存档</a>
+          <a class="btn btn-primary" id="download-btn-2" href="https://github.com/Camellia-design/church-walk/releases/latest/download/church-walk-windows-latest.zip" download>下载最新版</a>
+          <a class="btn btn-ghost" id="version-zip-link" href="https://github.com/Camellia-design/church-walk/releases/download/v0.13.0/church-walk-windows-v0.13.0.zip" download>本版本存档</a>
         </div>
       </div>
-      <p class="note">未签名的开发版：如果 Windows 提示“未知发布者”，选择“更多信息 → 仍要运行”。macOS / Linux 版暂未打包。</p>
+      <p class="note">完整压缩包约 312 MB，由 GitHub Releases 托管（普通仓库单文件限制 100 MB，所以不再把大 zip 放进 Pages 仓库）；页面上“最新版”永远指向最新 Release。</p>
+      <p class="note">未签名的开发版：如果 Windows 提示“未知发布者”，选择“更多信息 → 仍要运行”。macOS / Linux 版暂未打包。联机请放行 UDP 7777（或房间页填写的端口）。</p>
     </section>
 
     <section>
       <div class="two-col">
         <div class="copy">
           <h2>这个版本里有什么</h2>
-          <p>场景来自之前用 Blender 建模的完整教堂：双塔西立面、玫瑰窗、中殿、侧廊、横厅、圣坛、唱诗班席、祭坛金屏、管风琴和庭院墓地。Godot 版重新做了碰撞、材质贴图和室内灯光。</p>
+          <p>教堂地图、地图编辑器和游戏共用同一份 <code>maps\教堂.json</code>。当前有 3 块可下木板、1 扇可翻窗，游戏是唯一的第三人称视角，不再有第一人称/F5/F6/F7 这些旧入口。</p>
           <ul class="feature-list">
-            <li>第一人称控制：WASD/方向键行走、鼠标视角、Shift 冲刺、Space 跳跃；按 F5 切换第三人称</li>
-            <li>角色模型：Meshy AI 的 Midnight Elegance，52 根骨骼的 SmartRigArmature + Running 跑步循环；行走/冲刺时按速度播放跑步动画，静止时停在当前跑姿</li>
-            <li>第一人称身体：只显示相机前独立的双臂 viewmodel，双腿/躯干隐藏；右手握住刀柄、刀刃斜朝左上方/外，左手自然放松，行走/冲刺和转头时会跟着晃动；hand.R 上预留了 FirstPersonWeaponMount，以后加枪和持枪动画可单独驱动双臂骨架，不干扰跑步腿</li>
-            <li>F6 手部调节：游戏里打开面板，实时调整左右手位置、肘部方向、手腕/手掌角度、前臂滚转、手指各节弯曲、刀的局部位置/旋转/缩放和晃动强度；调好后可保存，下次启动自动读取</li>
-            <li>局域网联机（F7）：主机边玩边当服务器，最多 4 人；朋友用 Radmin VPN 或同一局域网填主机 IP 和端口加入，Windows 防火墙放行 UDP 7777。远程玩家显示完整角色、跑步动画和刀，位置带插值；目前没有专用服务器、语音和玩家间碰撞</li>
-            <li>血量与轻刀：100 点血量显示在左下角；鼠标左键挥出轻刀，对前方扇形区域内目标造成 25 点伤害（半径 1.5、左右各 45°）。联机时伤害和血量同步，血量归零后不能继续挥刀；目前没有死亡/复活，挥刀动画先做在第一人称</li>
-            <li>真实尺度碰撞：墙、柱子、长椅、祭坛、唱诗班席、庭院围墙、墓碑和树干；楼梯用隐藏坡道，可直接走上去</li>
-            <li>程序化贴图重建：石材、木纹、地面、屋顶、草地和 19 张彩色玻璃贴图</li>
-            <li>固定下载链接：<a href="downloads/church-walk-windows-latest.zip">downloads/church-walk-windows-latest.zip</a> 永远指向最新版</li>
+            <li><b>双阵营联机：</b>最多 5 人，1 名监管者 + 4 名求生者；房主边玩边当服务器，朋友在房间页用 IP 和端口加入，可用 Radmin VPN 或同一局域网，窗口内支持玩家胶囊碰撞。</li>
+            <li><b>角色与移动：</b>求生者奔跑 4.2 m/s，按 Shift 切 2.1 m/s 缓慢行走；奶娃 5.2 m/s。第三人称平滑跟随镜头，没有跳跃、耐力条或倒地倒计时。</li>
+            <li><b>轻刀攻击：</b>左键挥刀，整刀 1.214 秒（前摇 0.503 秒 / 伤害窗口 0.304 秒 / 伤害窗后后摇 0.407 秒）。伤害窗内前方 2.0 米、左右各 60°、上下各 1.2 米的 3D 范围显示为红色；每刀每个求生者最多掉一次 25 血，50 血挨两刀倒地，按 R 原地回满 50 血。</li>
+            <li><b>翻窗与木板：</b>胸口到窗中心距离小于 1.5 米可翻窗（求生者 0.7 秒，奶娃 2.3 秒）；求生者在木板范围按 Space 下板，0.7 秒后形成直立空气墙；落板稳定后可在同一范围按 Space 翻板。</li>
+            <li><b>被板砸与眩晕：</b>下板瞬间处在落定空气墙内的奶娃会被立刻推到较近一侧的空气墙正中间贴边位置，打断动作并眩晕 2.6 秒；眩晕时头上播放 4.833 秒的 Headache_Relief 动画前 2.6 秒。</li>
+            <li><b>监管者踩板：</b>奶娃站进已落下木板的交互范围按 Space，可用 Charged_Upward_Slash 动画踩板 2 秒。结束后空气墙消失、木板碎成 8 块躺地碎片，所有玩家都能通过；踩板中被另一块板砸晕会打断。</li>
+            <li><b>设置与退出投票：</b>游戏内按 Esc 打开设置（目前只有“投票退出”）；点它后所有玩家都能选同意/拒绝，全员投完且同意票过半就一起回到房间界面，连接和槽位保留，可再开局。按 0 释放/重新捕获鼠标。</li>
+            <li><b>独立地图编辑器：</b>同包附带 ChurchMapEditor.exe，可改材质/颜色、放置教堂组件、调整每块木板自己的半透明交互范围；试玩可直接看当前游戏效果。</li>
           </ul>
         </div>
         <div class="gallery">
           <figure>
-            <img src="assets/hero.jpg" alt="教堂外观" loading="lazy">
+            <img src="assets/hero.jpg" alt="哥特教堂外观与庭院" loading="lazy">
             <figcaption>外观 · 教堂与庭院</figcaption>
           </figure>
           <figure>
-            <img src="assets/thirdperson.jpg" alt="第三人称角色画面" loading="lazy">
-            <figcaption>第三人称 · F5 查看角色和跑步动画</figcaption>
+            <img src="assets/hunter_idle.jpg" alt="奶娃第三人称待机站姿" loading="lazy">
+            <figcaption>奶娃 · 第三人称直腿站姿待机（手持鲨鱼毛绒武器）</figcaption>
           </figure>
           <figure>
-            <img src="assets/firstperson.jpg" alt="第一人称右手握刀、左手放松" loading="lazy">
-            <figcaption>第一人称 · 右手握刀，左手自然放松（双腿已隐藏）</figcaption>
+            <img src="assets/attack_range.jpg" alt="奶娃挥刀时显示红色三维刀气范围" loading="lazy">
+            <figcaption>轻刀 · 伤害窗口将 2 米 / 120° 的真实范围整片涂红</figcaption>
           </figure>
           <figure>
-            <img src="assets/attack.jpg" alt="第一人称轻刀与左下角血条" loading="lazy">
-            <figcaption>轻刀 · 左键挥刀，左下角显示 100 点生命</figcaption>
+            <img src="assets/board_stomp.jpg" alt="奶娃在木板前做踩板动作" loading="lazy">
+            <figcaption>踩板 · 2 秒 Charged_Upward_Slash，结束后木板碎落、可以通行</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/board_stun.jpg" alt="被板砸眩晕的奶娃" loading="lazy">
+            <figcaption>被板砸 · 挪到空气墙侧面贴边点并眩晕 2.6 秒</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/vote_exit.jpg" alt="退出投票界面上的同意与拒绝按钮" loading="lazy">
+            <figcaption>设置 → 退出投票 · 所有玩家选择同意或拒绝，过半同意后一起回房间</figcaption>
           </figure>
         </div>
       </div>
@@ -179,16 +188,17 @@
         </div>
         <div style="padding: 18px 20px 20px;">
           <div class="controls-grid">
-            <div class="key"><b>W A S D / ↑ ↓ ← →</b><span>前后左右移动</span></div>
-            <div class="key"><b>鼠标</b><span>转动视角</span></div>
-            <div class="key"><b>Shift</b><span>冲刺</span></div>
-            <div class="key"><b>Space</b><span>跳跃</span></div>
-            <div class="key"><b>F5</b><span>切换第一 / 第三人称</span></div>
-            <div class="key"><b>F6</b><span>打开手部调节面板</span></div>
-            <div class="key"><b>F7</b><span>打开局域网联机面板</span></div>
-            <div class="key"><b>鼠标左键</b><span>挥出轻刀（25 点伤害）</span></div>
+            <div class="key"><b>W A S D / ↑ ↓ ← →</b><span>按镜头方向移动</span></div>
+            <div class="key"><b>鼠标</b><span>旋转第三人称镜头</span></div>
+            <div class="key"><b>Shift</b><span>仅求生者：奔跑 4.2 ↔ 行走 2.1 m/s</span></div>
+            <div class="key"><b>鼠标左键</b><span>监管者轻刀（每次命中 25 伤害）</span></div>
+            <div class="key"><b>Space</b><span>翻窗 / 求生者下板、翻板 / 监管者踩板</span></div>
+            <div class="key"><b>R</b><span>求生者倒地后原地复活回满 50 血</span></div>
+            <div class="key"><b>Esc</b><span>游戏内打开/关闭设置与投票退出</span></div>
+            <div class="key"><b>0</b><span>释放 / 重新捕获鼠标（也可点画面重新捕获）</span></div>
+            <div class="key"><b>F11 / Alt+Enter</b><span>全屏 / 窗口切换</span></div>
           </div>
-          <p class="note">按 <b>Esc</b> 释放鼠标；鼠标释放后在游戏画面内点击左键可重新捕获。出生点在教堂西侧步道，面向西大门。</p>
+          <p class="note">游戏内只有第三人称。出生后可在地图上找到 3 块可下木板和 1 扇可翻窗；联机时所有玩家投票退出通过后会回房间界面，房主可以重新开始下一局。</p>
         </div>
       </div>
     </section>
@@ -196,7 +206,7 @@
 
   <footer>
     <div class="wrap">
-      <p>更新流程：改 <code>godot_project/project.godot</code> 里的 <code>config/version</code>，然后运行 <code>godot_project/build_site.bat</code>。脚本会重新导出 Windows exe、生成 zip，并把 <code>downloads/church-walk-windows-latest.zip</code> 替换为新版本；历史版本 zip 保留在 <code>downloads/</code>。</p>
+      <p>更新流程：<code>godot_project/build_site.ps1</code> 调用 <code>package_local.ps1</code> 生成当前完整包（ChurchWalk.exe、ChurchMapEditor.exe、README.txt、maps\教堂.json），并把 <code>version.json</code> 的下载地址指向对应 GitHub Release；把 zip 以 <code>church-walk-windows-latest.zip</code> 和本版本文件名上传到 <code>v&lt;版本&gt;</code> Release，再用 <code>deploy_github.ps1</code> 提交并推送页面，GitHub Pages 会在 1–2 分钟内更新。</p>
       <p>本页为纯静态下载页，不依赖外部 CDN。</p>
     </div>
   </footer>
@@ -209,7 +219,7 @@
         .then((v) => {
           const ver = v.version || '0.0.0';
           const zip = v.windows_zip || ('church-walk-windows-v' + ver + '.zip');
-          const latest = v.windows_latest || 'downloads/church-walk-windows-latest.zip';
+          const latest = v.windows_latest || 'https://github.com/Camellia-design/church-walk/releases/latest/download/church-walk-windows-latest.zip';
           const size = v.size_bytes ? (v.size_bytes / 1048576).toFixed(1) + ' MB' : '—';
           const ts = v.updated_utc ? new Date(v.updated_utc) : null;
           $('version-chip').textContent = 'v' + ver;
@@ -219,7 +229,7 @@
           $('size-text').textContent = size;
           $('download-btn').href = latest + '?v=' + encodeURIComponent(ver);
           $('download-btn-2').href = latest + '?v=' + encodeURIComponent(ver);
-          $('version-zip-link').href = 'downloads/' + zip;
+          $('version-zip-link').href = v.windows_zip_url || (latest.replace('church-walk-windows-latest.zip', zip));
           $('version-zip-link').textContent = '本版本存档 (' + zip + ')';
           if (v.sha256) $('hash-text').textContent = 'SHA-256：' + v.sha256;
         })

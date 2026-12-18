@@ -1,8 +1,9 @@
 {
-    "version":  "0.10.0",
-    "updated_utc":  "2026-12-16T02:31:02Z",
-    "windows_latest":  "downloads/church-walk-windows-latest.zip",
-    "windows_zip":  "church-walk-windows-v0.10.0.zip",
-    "size_bytes":  85046670,
-    "sha256":  "756341c9646951382f5d374778272b896386f03be9614895f4bb897151003bff"
+    "version":  "0.13.0",
+    "updated_utc":  "2026-12-18T11:13:45Z",
+    "windows_latest":  "https://github.com/Camellia-design/church-walk/releases/latest/download/church-walk-windows-latest.zip",
+    "windows_zip":  "church-walk-windows-v0.13.0.zip",
+    "size_bytes":  327582598,
+    "sha256":  "8cce2ae16f702176fee1a66e65d4e816d2ee94f72d732ad72a623673882d600c",
+    "windows_zip_url":  "https://github.com/Camellia-design/church-walk/releases/download/v0.13.0/church-walk-windows-v0.13.0.zip"
 }
